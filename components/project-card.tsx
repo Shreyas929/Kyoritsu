@@ -1,8 +1,14 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Zap, Terminal, Shield, ArrowUpRight, type LucideIcon } from "lucide-react"
-import { Zap, Terminal, Shield, Cable } from "lucide-react"
+import {
+  Zap,
+  Terminal,
+  Shield,
+  Cable,
+  ArrowUpRight,
+  type LucideIcon,
+} from "lucide-react"
 import { useLanguage } from "@/components/language-provider"
 import type { Project, ProjectStatus } from "@/lib/projects"
 
@@ -10,6 +16,7 @@ const iconMap: Record<Project["icon"], LucideIcon> = {
   zap: Zap,
   terminal: Terminal,
   shield: Shield,
+  cable: Cable,
 }
 
 const statusStyles: Record<
