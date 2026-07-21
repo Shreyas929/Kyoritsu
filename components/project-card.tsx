@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { Zap, Terminal, Shield, ArrowUpRight, type LucideIcon } from "lucide-react"
+import { Zap, Terminal, Shield, Cable } from "lucide-react"
 import { useLanguage } from "@/components/language-provider"
 import type { Project, ProjectStatus } from "@/lib/projects"
 
