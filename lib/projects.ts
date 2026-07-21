@@ -7,7 +7,7 @@ export interface Project {
   descEn: string
   descJa: string
   status: ProjectStatus
-  icon: "zap" | "terminal" | "shield"
+  icon: "zap" | "terminal" | "shield" | "cable"
   url: string
 }
 
