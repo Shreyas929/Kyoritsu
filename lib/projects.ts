@@ -44,4 +44,15 @@ export const projects: Project[] = [
     icon: "shield",
     url: "https://huggingface.co/spaces/KyoritsuNMAMIT/Breaker_Spec_verification",
   },
+  {
+    id: 4,
+    titleEn: "Wire Verification",
+    titleJa: "電線検証",
+    descEn:
+      "AI-based system for verifying wire specifications against engineering documents.",
+    descJa: "仕様書に基づき電線の規格を検証するAIシステム",
+    status: "running",
+    icon: "cable",
+    url: "https://huggingface.co/spaces/KyoritsuNMAMIT/Wire_Verification",
+  },
 ]
