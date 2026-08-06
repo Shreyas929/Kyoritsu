@@ -53,6 +53,6 @@ export const projects: Project[] = [
     descJa: "仕様書に基づき電線の規格を検証するAIシステム",
     status: "running",
     icon: "cable",
-    url: "https://huggingface.co/spaces/KyoritsuNMAMIT/Wire_Verification",
+    url: "https://wire-verify-enez.vercel.app/",
   },
 ]
